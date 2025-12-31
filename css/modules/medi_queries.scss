@@ -1,0 +1,152 @@
+@media (max-width: 991.98px) {
+    .phone {
+        span {
+            display: none !important;
+        }
+    }
+
+    .nav_toggle {
+        display: block;
+        /* Show hamburger */
+        background: none;
+        border: none;
+        font-size: 1.5rem;
+        color: white;
+        /* ya apni color */
+        cursor: pointer;
+    }
+
+    .ternary_nav-inner {
+        font-size: .6rem !important;
+
+        ul {
+            display: flex;
+            align-items: center;
+
+            li {
+                list-style: none;
+
+                a {
+                    padding: .5rem !important;
+
+                }
+            }
+        }
+    }
+ 
+
+  .hero_dtl {
+    max-width: 100%;
+    flex: 100%;
+  }
+
+  .cart_summary {
+    width: 100%;
+  }
+
+}
+
+
+@media (max-width: 767.98px) {
+
+    .primary_nav {
+        background-color: var(--colorSeconday);
+        color: var(--colorPrimary);
+        font-weight: 500;
+        font-size: 0.75rem;
+    }
+
+    .primary_nav-inner {
+
+        .phone {
+            order: 1;
+            color: #00008C;
+            margin-left: auto;
+            // i {
+            //     display: none !important;
+            // }
+        }
+
+        p {
+            color: #00008C !important;
+        }
+
+        .account {
+            order: 2;
+
+            span {
+                display: none;
+            }
+
+            .downArrow {
+                display: none;
+            }
+        }
+
+        ul {
+            order: 3;
+        }
+
+        .user {
+            order: 2 !important;
+            display: block !important;
+            color: #00008C;
+            // padding-inline: .5rem;
+        }
+
+        .cart {
+            order: 1 !important;
+            color: #00008C;
+            // padding-inline: .5rem;
+        }
+    }
+
+    .nav_toggle {
+        display: block !important;
+        background: none;
+        border: none;
+        font-size: 1.5rem;
+        color: white;
+        background-color: transparent;
+        cursor: pointer;
+    }
+
+    .secondary_nav {
+        background-color: var(--colorPrimary);
+
+        .seconday_nav-inner {
+
+
+            a {
+                .logo {
+                    display: none;
+                }
+
+                .mobile_logo {
+                    display: block !important;
+                    max-width: 8rem;
+                }
+            }
+
+            .logos {
+                display: none;
+            }
+        }
+    }
+
+    .ternary_nav {
+        display: none !important;
+    }
+}
+
+
+@media (max-width: 575.98px) {
+    .primary_nav-inner {
+        .free_shipping {
+            p {
+                display: none;
+            }
+        }
+    }
+    
+}
